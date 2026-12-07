@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.skysoftsolutions.localaiapp-mergeDebugResources-78:/values-v35/values-v35.xml",
+            "map": [
+                {
+                    "source": "D:\\Android Work Space\\Projects\\LocalAI\\app\\src\\main\\res\\values-v35\\themes.xml",
+                    "from": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "56",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "520"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "8",
+                        "endColumns": "12",
+                        "endOffsets": "519"
+                    }
+                }
+            ]
+        }
+    ]
+}

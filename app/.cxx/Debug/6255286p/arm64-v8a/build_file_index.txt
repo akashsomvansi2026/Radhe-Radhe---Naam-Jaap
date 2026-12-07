@@ -1,0 +1,1 @@
+D:\Android Work Space\Projects\LocalAI\app\src\main\cpp\CMakeLists.txt

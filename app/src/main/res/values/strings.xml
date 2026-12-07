@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Radhe Radhe - Naam Jaap</string>
+    <string name="app_title_hindi">राधे राधे</string>
+    <string name="app_subtitle_hindi">नाम जप साधना</string>
+    <string name="app_subtitle_en">Naam Jaap Sadhana</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_jaap">Jaap</string>
+    <string name="nav_sankalp">Sankalp</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_my_sadhana">My Sadhana</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Start Sadhana</string>
+    <string name="onboarding_welcome_title">Warm Welcome to Your Naam Jaap Sadhana</string>
+    <string name="onboarding_welcome_desc">Make Radha Naam Jaap a serene daily spiritual practice, inspired by devotional Vrindavan Bhakti.</string>
+    <string name="onboarding_feature_mala">Digital Mala</string>
+    <string name="onboarding_feature_sankalp">Daily Sankalp</string>
+    <string name="onboarding_feature_progress">Sadhana Progress</string>
+
+    <string name="onboarding_sankalp_title">Daily Sankalp</string>
+    <string name="onboarding_sankalp_desc">Take a sacred daily vow to chant Radha Naam and bring peaceful consistency to your Sadhana.</string>
+    <string name="onboarding_sankalp_label">My Daily Sankalp</string>
+    <string name="onboarding_sankalp_confirm">Set My Sankalp</string>
+
+    <string name="onboarding_progress_title">Sadhana Progress</string>
+    <string name="onboarding_progress_desc">Track completed malas, lifetime Naam Jaap, daily Sankalp progress, streaks, and gentle reminders.</string>
+
+    <!-- Home -->
+    <string name="stat_today_jaap">Today\'s Jaap</string>
+    <string name="stat_completed_malas">Completed Malas</string>
+    <string name="stat_streak_days">Streak Days</string>
+    <string name="stat_total_jaap">Total Naam Jaap</string>
+    <string name="daily_sankalp_card_title">Today\'s Sankalp</string>
+    <string name="edit_goal">Edit</string>
+    <string name="sankalp_complete_badge">Sankalp Complete</string>
+    <string name="start_naam_jaap">Start Naam Jaap</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_jap_mala">Jap Mala</string>
+    <string name="shortcut_sankalp">Sankalp</string>
+    <string name="shortcut_history">Jaap History</string>
+    <string name="shortcut_radha_naam">Radha Naam</string>
+    <string name="shortcut_reminder">Reminders</string>
+    <string name="shortcut_bhajan">Bhajan</string>
+    <string name="shortcut_pravachan">Pravachan</string>
+    <string name="shortcut_settings">Settings</string>
+
+    <!-- Jaap Screen -->
+    <string name="jaap_tap_label">Radhe Radhe\nChant Now</string>
+    <string name="jaap_mala_complete">Mala Complete!</string>
+    <string name="jaap_session_target">Session Target</string>
+    <string name="jaap_unlimited">Unlimited</string>
+    <string name="jaap_custom">Custom</string>
+    <string name="jaap_reset">Reset</string>
+    <string name="jaap_undo">Undo</string>
+    <string name="jaap_save">Save</string>
+    <string name="jaap_keep_awake">Keep Screen Awake</string>
+    <string name="jaap_reset_confirm_title">Reset Current Mala?</string>
+    <string name="jaap_reset_confirm_msg">This will reset your current incomplete mala counter to 0. Completed malas and daily totals remain saved.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Naam Jaap Reminders</string>
+    <string name="notification_channel_desc">Daily spiritual reminders for your Naam Jaap Sankalp</string>
+    <string name="notification_title">राधे राधे</string>
+    <string name="notification_default_message">आज का नाम जप संकल्प पूर्ण करने का समय हो गया है।</string>
+    <string name="notification_action_start">Start Jaap</string>
+
+    <!-- Common -->
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+
+    <!-- Disclaimer & Privacy -->
+    <string name="independent_disclaimer">Independent devotional application inspired by Vrindavan Radha Bhakti and teachings associated with Shri Premanand Ji Maharaj. This app is not officially affiliated with or endorsed by Shri Premanand Ji Maharaj or any ashram.</string>
+</resources>

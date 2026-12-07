@@ -1,0 +1,38 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.skysoftsolutions.localaiapp-mergeDebugResources-78:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\AndroidWorkSpace\\dependency\\caches\\9.4.1\\transforms\\75583b8ade3f7f01e323f381688b80ea\\transformed\\core-splashscreen-1.2.0\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "433"
+                    },
+                    "to": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "128",
+                        "endLines": "8",
+                        "endColumns": "12",
+                        "endOffsets": "506"
+                    }
+                },
+                {
+                    "source": "C:\\AndroidWorkSpace\\dependency\\caches\\9.4.1\\transforms\\628b6a8b4aacae2edf7b2ad58cb4a594\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

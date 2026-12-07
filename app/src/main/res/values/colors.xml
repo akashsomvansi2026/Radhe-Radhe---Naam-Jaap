@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="deep_purple">#310B45</color>
+    <color name="primary_rose">#920B64</color>
+    <color name="magenta_accent">#C21875</color>
+    <color name="divine_gold">#FFC65C</color>
+    <color name="soft_cream">#FFF4E5</color>
+    <color name="lotus_pink">#F8C7D8</color>
+    <color name="text_primary">#320B32</color>
+</resources>

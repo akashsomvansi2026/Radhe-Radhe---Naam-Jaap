@@ -1,0 +1,64 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.skysoftsolutions.localaiapp-mergeDebugResources-78:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "C:\\AndroidWorkSpace\\dependency\\caches\\9.4.1\\transforms\\75583b8ade3f7f01e323f381688b80ea\\transformed\\core-splashscreen-1.2.0\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "195"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "102",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "242"
+                    }
+                },
+                {
+                    "source": "C:\\AndroidWorkSpace\\dependency\\caches\\9.4.1\\transforms\\ec16d8651f75a8178bfbbb37473ddf1a\\transformed\\appcompat-1.7.0\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,125,209,293,389,491,593,687",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "120,204,288,384,486,588,682,771"
+                    },
+                    "to": {
+                        "startLines": "5,6,7,8,9,10,11,19",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "247,317,401,485,581,683,785,1390",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "312,396,480,576,678,780,874,1474"
+                    }
+                },
+                {
+                    "source": "D:\\Android Work Space\\Projects\\LocalAI\\app\\src\\main\\res\\values-night\\themes.xml",
+                    "from": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "103",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "609"
+                    },
+                    "to": {
+                        "startLines": "12",
+                        "startColumns": "4",
+                        "startOffsets": "879",
+                        "endLines": "18",
+                        "endColumns": "12",
+                        "endOffsets": "1385"
+                    }
+                }
+            ]
+        }
+    ]
+}

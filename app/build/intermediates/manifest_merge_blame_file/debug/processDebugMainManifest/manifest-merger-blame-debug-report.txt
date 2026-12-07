@@ -1,0 +1,411 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.skysoftsolutions.localaiapp"
+4    android:versionCode="14"
+5    android:versionName="2.0.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="36" />
+9-->INJECTED
+10
+11    <!-- Notifications for daily Naam Jaap reminders (Android 13+) -->
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:6:5-77
+12-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:6:22-74
+13    <!-- Precise daily reminder scheduling when permitted by user/system -->
+14    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+14-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:8:5-79
+14-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:8:22-76
+15    <!-- Reschedule reminders after device reboot -->
+16    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+16-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:10:5-81
+16-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:10:22-78
+17    <!-- Gentle haptic/vibration feedback during chanting -->
+18    <uses-permission android:name="android.permission.VIBRATE" />
+18-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:12:5-66
+18-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:12:22-63
+19    <uses-permission android:name="android.permission.WAKE_LOCK" />
+19-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:23:5-68
+19-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:23:22-65
+20    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+20-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:24:5-79
+20-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:24:22-76
+21    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+21-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:26:5-77
+21-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:26:22-74
+22
+23    <permission
+23-->[androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+24        android:name="com.skysoftsolutions.localaiapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+24-->[androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+25        android:protectionLevel="signature" />
+25-->[androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+26
+27    <uses-permission android:name="com.skysoftsolutions.localaiapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+27-->[androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+27-->[androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+28
+29    <application
+29-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:19:5-75:19
+30        android:name="com.skysoftsolutions.localaiapp.RadheRadheApp"
+30-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:20:9-38
+31        android:allowBackup="true"
+31-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:21:9-35
+32        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+32-->[androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+33        android:dataExtractionRules="@xml/data_extraction_rules"
+33-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:22:9-65
+34        android:debuggable="true"
+35        android:extractNativeLibs="false"
+35-->INJECTED
+36        android:fullBackupContent="@xml/backup_rules"
+36-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:23:9-54
+37        android:icon="@mipmap/ic_launcher"
+37-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:24:9-43
+38        android:label="@string/app_name"
+38-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:25:9-41
+39        android:localeConfig="@xml/locales_config"
+39-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:26:9-51
+40        android:roundIcon="@mipmap/ic_launcher_round"
+40-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:27:9-54
+41        android:supportsRtl="true"
+41-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:28:9-35
+42        android:theme="@style/Theme.RadheRadhe.Splash" >
+42-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:29:9-55
+43        <activity
+43-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:31:9-40:20
+44            android:name="com.skysoftsolutions.localaiapp.MainActivity"
+44-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:32:13-41
+45            android:exported="true"
+45-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:33:13-36
+46            android:theme="@style/Theme.RadheRadhe.Splash"
+46-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:34:13-59
+47            android:windowSoftInputMode="adjustResize" >
+47-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:35:13-55
+48            <intent-filter>
+48-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:36:13-39:29
+49                <action android:name="android.intent.action.MAIN" />
+49-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:37:17-69
+49-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:37:25-66
+50
+51                <category android:name="android.intent.category.LAUNCHER" />
+51-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:38:17-77
+51-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:38:27-74
+52            </intent-filter>
+53        </activity>
+54
+55        <receiver
+55-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:42:9-52:20
+56            android:name="com.skysoftsolutions.localaiapp.core.notification.ReminderBroadcastReceiver"
+56-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:43:13-72
+57            android:enabled="true"
+57-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:44:13-35
+58            android:exported="false" >
+58-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:45:13-37
+59            <intent-filter>
+59-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:46:13-51:29
+60                <action android:name="android.intent.action.BOOT_COMPLETED" />
+60-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:47:17-79
+60-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:47:25-76
+61                <action android:name="android.intent.action.TIME_SET" />
+61-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:48:17-73
+61-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:48:25-70
+62                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+62-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:49:17-81
+62-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:49:25-78
+63                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+63-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:50:17-84
+63-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:50:25-81
+64            </intent-filter>
+65        </receiver>
+66
+67        <provider
+67-->INJECTED
+68            android:name="androidx.core.content.FileProvider"
+68-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:55:13-62
+69            android:authorities="com.skysoftsolutions.localaiapp.fileprovider"
+69-->INJECTED
+70            android:exported="false"
+70-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:57:13-37
+71            android:grantUriPermissions="true" >
+71-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:58:13-47
+72            <meta-data
+72-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:59:13-61:54
+73                android:name="android.support.FILE_PROVIDER_PATHS"
+73-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:60:17-67
+74                android:resource="@xml/file_paths" />
+74-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:61:17-51
+75        </provider>
+76        <provider
+76-->INJECTED
+77            android:name="androidx.startup.InitializationProvider"
+77-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:65:13-67
+78            android:authorities="com.skysoftsolutions.localaiapp.androidx-startup"
+78-->INJECTED
+79            android:exported="false" >
+79-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:67:13-37
+80            <meta-data
+80-->[androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+81                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+81-->[androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+82                android:value="androidx.startup" />
+82-->[androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+83            <meta-data
+83-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+84-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+85                android:value="androidx.startup" />
+85-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+86            <meta-data
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+88                android:value="androidx.startup" />
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+89        </provider>
+90
+91        <activity
+91-->[androidx.compose.ui:ui-test-manifest:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\412949e756b0b7b08fbb8279e64c5145\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:23:9-25:39
+92            android:name="androidx.activity.ComponentActivity"
+92-->[androidx.compose.ui:ui-test-manifest:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\412949e756b0b7b08fbb8279e64c5145\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:24:13-63
+93            android:exported="true" />
+93-->[androidx.compose.ui:ui-test-manifest:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\412949e756b0b7b08fbb8279e64c5145\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:25:13-36
+94        <activity
+94-->[androidx.compose.ui:ui-tooling-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a1e3ff71b5ad78f89b27553981ba651b\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+95            android:name="androidx.compose.ui.tooling.PreviewActivity"
+95-->[androidx.compose.ui:ui-tooling-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a1e3ff71b5ad78f89b27553981ba651b\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+96            android:exported="true" />
+96-->[androidx.compose.ui:ui-tooling-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a1e3ff71b5ad78f89b27553981ba651b\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+97
+98        <service
+98-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:39:9-45:35
+99            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+99-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:40:13-88
+100            android:directBootAware="false"
+100-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:41:13-44
+101            android:enabled="@bool/enable_system_alarm_service_default"
+101-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:42:13-72
+102            android:exported="false" />
+102-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:43:13-37
+103        <service
+103-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:46:9-52:35
+104            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+104-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:47:13-84
+105            android:directBootAware="false"
+105-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:48:13-44
+106            android:enabled="@bool/enable_system_job_service_default"
+106-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:49:13-70
+107            android:exported="true"
+107-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:50:13-36
+108            android:permission="android.permission.BIND_JOB_SERVICE" />
+108-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:51:13-69
+109        <service
+109-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:53:9-59:35
+110            android:name="androidx.work.impl.foreground.SystemForegroundService"
+110-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:54:13-81
+111            android:directBootAware="false"
+111-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:55:13-44
+112            android:enabled="@bool/enable_system_foreground_service_default"
+112-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:56:13-77
+113            android:exported="false" />
+113-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:57:13-37
+114
+115        <receiver
+115-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:61:9-66:35
+116            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+116-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:62:13-88
+117            android:directBootAware="false"
+117-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:63:13-44
+118            android:enabled="true"
+118-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:64:13-35
+119            android:exported="false" />
+119-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:65:13-37
+120        <receiver
+120-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:67:9-77:20
+121            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+121-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:68:13-106
+122            android:directBootAware="false"
+122-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:69:13-44
+123            android:enabled="false"
+123-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:70:13-36
+124            android:exported="false" >
+124-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:71:13-37
+125            <intent-filter>
+125-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:73:13-76:29
+126                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+126-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:74:17-87
+126-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:74:25-84
+127                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+127-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:75:17-90
+127-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:75:25-87
+128            </intent-filter>
+129        </receiver>
+130        <receiver
+130-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:78:9-88:20
+131            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+131-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:79:13-104
+132            android:directBootAware="false"
+132-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:80:13-44
+133            android:enabled="false"
+133-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:81:13-36
+134            android:exported="false" >
+134-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:82:13-37
+135            <intent-filter>
+135-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:84:13-87:29
+136                <action android:name="android.intent.action.BATTERY_OKAY" />
+136-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:85:17-77
+136-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:85:25-74
+137                <action android:name="android.intent.action.BATTERY_LOW" />
+137-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:86:17-76
+137-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:86:25-73
+138            </intent-filter>
+139        </receiver>
+140        <receiver
+140-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:89:9-99:20
+141            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+141-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:90:13-104
+142            android:directBootAware="false"
+142-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:91:13-44
+143            android:enabled="false"
+143-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:92:13-36
+144            android:exported="false" >
+144-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:93:13-37
+145            <intent-filter>
+145-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:95:13-98:29
+146                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+146-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:96:17-83
+146-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:96:25-80
+147                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+147-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:97:17-82
+147-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:97:25-79
+148            </intent-filter>
+149        </receiver>
+150        <receiver
+150-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:100:9-109:20
+151            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+151-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:101:13-103
+152            android:directBootAware="false"
+152-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:102:13-44
+153            android:enabled="false"
+153-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:103:13-36
+154            android:exported="false" >
+154-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:104:13-37
+155            <intent-filter>
+155-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:106:13-108:29
+156                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+156-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:107:17-79
+156-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:107:25-76
+157            </intent-filter>
+158        </receiver>
+159        <receiver
+159-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:110:9-121:20
+160            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+160-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:111:13-88
+161            android:directBootAware="false"
+161-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:112:13-44
+162            android:enabled="false"
+162-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:113:13-36
+163            android:exported="false" >
+163-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:114:13-37
+164            <intent-filter>
+164-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:116:13-120:29
+165                <action android:name="android.intent.action.BOOT_COMPLETED" />
+165-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:47:17-79
+165-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:47:25-76
+166                <action android:name="android.intent.action.TIME_SET" />
+166-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:48:17-73
+166-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:48:25-70
+167                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+167-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:49:17-81
+167-->D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:49:25-78
+168            </intent-filter>
+169        </receiver>
+170        <receiver
+170-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:122:9-131:20
+171            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+171-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:123:13-99
+172            android:directBootAware="false"
+172-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:124:13-44
+173            android:enabled="@bool/enable_system_alarm_service_default"
+173-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:125:13-72
+174            android:exported="false" >
+174-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:126:13-37
+175            <intent-filter>
+175-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:128:13-130:29
+176                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+176-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:129:17-98
+176-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:129:25-95
+177            </intent-filter>
+178        </receiver>
+179        <receiver
+179-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:132:9-142:20
+180            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+180-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:133:13-78
+181            android:directBootAware="false"
+181-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:134:13-44
+182            android:enabled="true"
+182-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:135:13-35
+183            android:exported="true"
+183-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:136:13-36
+184            android:permission="android.permission.DUMP" >
+184-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:137:13-57
+185            <intent-filter>
+185-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:139:13-141:29
+186                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+186-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:140:17-88
+186-->[androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:140:25-85
+187            </intent-filter>
+188        </receiver>
+189
+190        <service
+190-->[androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:24:9-28:63
+191            android:name="androidx.room.MultiInstanceInvalidationService"
+191-->[androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:25:13-74
+192            android:directBootAware="true"
+192-->[androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:26:13-43
+193            android:exported="false" />
+193-->[androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:27:13-37
+194
+195        <receiver
+195-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+196            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+196-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+197            android:directBootAware="false"
+197-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+198            android:enabled="true"
+198-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+199            android:exported="true"
+199-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+200            android:permission="android.permission.DUMP" >
+200-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+201            <intent-filter>
+201-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+202                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+202-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+202-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+203            </intent-filter>
+204            <intent-filter>
+204-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+205                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+205-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+205-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+206            </intent-filter>
+207            <intent-filter>
+207-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+208                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+208-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+208-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+209            </intent-filter>
+210            <intent-filter>
+210-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+211                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+211-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+211-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+212            </intent-filter>
+213        </receiver>
+214    </application>
+215
+216</manifest>

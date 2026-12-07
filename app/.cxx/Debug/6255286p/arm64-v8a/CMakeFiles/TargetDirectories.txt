@@ -1,0 +1,2 @@
+D:/Android Work Space/Projects/LocalAI/app/.cxx/Debug/6255286p/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/Android Work Space/Projects/LocalAI/app/.cxx/Debug/6255286p/arm64-v8a/CMakeFiles/rebuild_cache.dir

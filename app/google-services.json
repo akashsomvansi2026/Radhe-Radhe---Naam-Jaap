@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "509440941274",
+    "project_id": "registration-93e51",
+    "storage_bucket": "registration-93e51.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509440941274:android:61afb8ea528285674dd9e3",
+        "android_client_info": {
+          "package_name": "com.skysoftsolutions.localaiapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYRyju7pbStIHsTiPhIlXTHuY0LjX1u80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509440941274:android:05270da11d4779714dd9e3",
+        "android_client_info": {
+          "package_name": "com.skysoftsolutions.teammanagementsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYRyju7pbStIHsTiPhIlXTHuY0LjX1u80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

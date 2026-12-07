@@ -1,0 +1,28 @@
+
+# Android build files
+.gradle/
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+
+# Generated packages
+*.apk
+*.aab
+*.ap_
+*.zip
+
+# Local configuration
+local.properties
+.idea/
+*.iml
+
+# Signing credentials
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# Environment
+.env
+.env.local
+

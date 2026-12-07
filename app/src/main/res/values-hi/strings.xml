@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">राधे राधे - नाम जप</string>
+    <string name="app_title_hindi">राधे राधे</string>
+    <string name="app_subtitle_hindi">नाम जप साधना</string>
+    <string name="app_subtitle_en">नाम जप साधना</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_jaap">जप</string>
+    <string name="nav_sankalp">संकल्प</string>
+    <string name="nav_progress">प्रगति</string>
+    <string name="nav_my_sadhana">मेरी साधना</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">छोड़ें</string>
+    <string name="onboarding_next">आगे बढ़ें</string>
+    <string name="onboarding_start">साधना प्रारंभ करें</string>
+    <string name="onboarding_welcome_title">आपके नाम जप साधना में हार्दिक स्वागत है</string>
+    <string name="onboarding_welcome_desc">श्री प्रेमानंद जी महाराज की दिव्य प्रेरणा से राधा नाम जप को अपने जीवन की नित्य साधना बनाएं।</string>
+    <string name="onboarding_feature_mala">डिजिटल माला</string>
+    <string name="onboarding_feature_sankalp">दैनिक संकल्प</string>
+    <string name="onboarding_feature_progress">साधना प्रगति</string>
+
+    <string name="onboarding_sankalp_title">दैनिक संकल्प</string>
+    <string name="onboarding_sankalp_desc">प्रतिदिन राधे नाम का जप करने का एक पवित्र संकल्प लें और अपनी भक्ति साधना को नियमित बनाएं।</string>
+    <string name="onboarding_sankalp_label">मेरा दैनिक संकल्प</string>
+    <string name="onboarding_sankalp_confirm">अपना संकल्प निर्धारित करें</string>
+
+    <string name="onboarding_progress_title">साधना की प्रगति</string>
+    <string name="onboarding_progress_desc">पूर्ण माला, कुल नाम जप, दैनिक प्रगति, निरंतरता और दैनिक रिमाइंडर देखें।</string>
+
+    <!-- Home -->
+    <string name="stat_today_jaap">आज का जप</string>
+    <string name="stat_completed_malas">पूर्ण माला</string>
+    <string name="stat_streak_days">लगातार दिन</string>
+    <string name="stat_total_jaap">कुल नाम जप</string>
+    <string name="daily_sankalp_card_title">आज का संकल्प</string>
+    <string name="edit_goal">बदलें</string>
+    <string name="sankalp_complete_badge">संकल्प पूर्ण</string>
+    <string name="start_naam_jaap">नाम जप प्रारंभ करें</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_jap_mala">जप माला</string>
+    <string name="shortcut_sankalp">संकल्प</string>
+    <string name="shortcut_history">जप इतिहास</string>
+    <string name="shortcut_radha_naam">राधा नाम</string>
+    <string name="shortcut_reminder">रिमाइंडर</string>
+    <string name="shortcut_bhajan">भजन</string>
+    <string name="shortcut_pravachan">प्रवचन</string>
+    <string name="shortcut_settings">सेटिंग्स</string>
+
+    <!-- Jaap Screen -->
+    <string name="jaap_tap_label">राधे राधे\nजप करें</string>
+    <string name="jaap_mala_complete">माला पूर्ण!</string>
+    <string name="jaap_session_target">जप लक्ष्य</string>
+    <string name="jaap_unlimited">असीमित</string>
+    <string name="jaap_custom">कस्टम</string>
+    <string name="jaap_reset">रीसेट</string>
+    <string name="jaap_undo">पूर्ववत</string>
+    <string name="jaap_save">सेव करें</string>
+    <string name="jaap_keep_awake">स्क्रीन चालू रखें</string>
+    <string name="jaap_reset_confirm_title">वर्तमान माला रीसेट करें?</string>
+    <string name="jaap_reset_confirm_msg">इससे वर्तमान अधूरी माला की गिनती 0 हो जाएगी। पूर्ण मालाएं और आज का कुल जप सुरक्षित रहेगा।</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">नाम जप रिमाइंडर</string>
+    <string name="notification_channel_desc">आपके नाम जप संकल्प के लिए दैनिक आध्यात्मिक रिमाइंडर</string>
+    <string name="notification_title">राधे राधे</string>
+    <string name="notification_default_message">आज का नाम जप संकल्प पूर्ण करने का समय हो गया है।</string>
+    <string name="notification_action_start">जप प्रारंभ करें</string>
+
+    <!-- Common -->
+    <string name="confirm">पुष्टि करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="save">सेव करें</string>
+    <string name="delete">हटाएं</string>
+    <string name="back">वापस</string>
+    <string name="close">बंद करें</string>
+
+    <!-- Disclaimer & Privacy -->
+    <string name="independent_disclaimer">यह एक स्वतंत्र भक्ति एप्लिकेशन है, जो वृंदावन राधा भक्ति और श्री प्रेमानंद जी महाराज की आध्यात्मिक प्रेरणा से प्रेरित है। यह ऐप आधिकारिक रूप से श्री प्रेमानंद जी महाराज या किसी आश्रम से संबद्ध या समर्थित नहीं है।</string>
+</resources>

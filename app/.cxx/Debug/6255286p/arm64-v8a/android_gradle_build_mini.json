@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "D:\\Android Work Space\\Projects\\LocalAI\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "D:\\Android Work Space\\Projects\\LocalAI\\app\\.cxx\\Debug\\6255286p\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "D:\\Android Work Space\\Projects\\LocalAI\\app\\.cxx\\Debug\\6255286p\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

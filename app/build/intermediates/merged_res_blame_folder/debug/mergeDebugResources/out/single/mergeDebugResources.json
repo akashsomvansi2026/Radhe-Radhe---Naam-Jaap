@@ -1,0 +1,138 @@
+[
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_pravachan.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_pravachan.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_maharaj_jaap.webp.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/maharaj_jaap.webp"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_splash_logo.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_splash_logo.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_settings.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_sankalp.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_sankalp.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_bhajan.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_bhajan.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_home.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_bg_onboarding.webp.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/bg_onboarding.webp"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/xml_locales_config.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/xml/locales_config.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_plus.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_plus.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_reset.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_reset.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_save.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_save.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_bg_dashboard.webp.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/bg_dashboard.webp"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_minus.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_minus.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_mala_ring.png.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/mala_ring.png"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_history.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_divine_halo.png.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/divine_halo.png"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_bg_jaap.webp.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/bg_jaap.webp"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_bg_temple.webp.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/bg_temple.webp"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_premanand_maharaj.webp.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/premanand_maharaj.webp"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/xml_backup_rules.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_bg_splash.webp.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/bg_splash.webp"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_reminder.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_reminder.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_lotus.png.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/lotus.png"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/xml_file_paths.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/xml_data_extraction_rules.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_mala.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_mala.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_calendar.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_maharaj_dashboard.webp.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/maharaj_dashboard.webp"
+    },
+    {
+        "merged": "com.skysoftsolutions.localaiapp-debug-80:/drawable_ic_back.xml.flat",
+        "source": "com.skysoftsolutions.localaiapp-main-82:/drawable/ic_back.xml"
+    }
+]

@@ -1,0 +1,778 @@
+-- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:54:9-62:20
+	android:grantUriPermissions
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:58:13-47
+	android:authorities
+		INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:56:13-64
+	android:exported
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:57:13-37
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:55:13-62
+provider#androidx.startup.InitializationProvider
+INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:64:9-73:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\8ff093e0055c62a762a9a8e46deee845\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\8ff093e0055c62a762a9a8e46deee845\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:68:13-31
+	android:authorities
+		INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:66:13-68
+	android:exported
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:67:13-37
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:65:13-67
+manifest
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:2:1-77:12
+INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:2:1-77:12
+INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:2:1-77:12
+INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:2:1-77:12
+MERGED from [androidx.core:core-splashscreen:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\75583b8ade3f7f01e323f381688b80ea\transformed\core-splashscreen-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\f79a8a0eb3bc2ab6ff617fc6c5f826f2\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ec16d8651f75a8178bfbbb37473ddf1a\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3ad0e9aa9bdf8e143acdafa911f03373\transformed\hilt-navigation-compose-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7a4b3035a75d17f560e3a38520458cdc\transformed\hilt-navigation-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\5033c4e9ab7e9a8ea0b7b7a34c4b829a\transformed\navigation-common-2.8.9\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3124bc6d1437e7d744eec730d593634e\transformed\navigation-runtime-2.8.9\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\b5bede289560ce54557b03f196741258\transformed\navigation-common-ktx-2.8.9\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\402cf282d9ebd5db1b0cb53eee262daa\transformed\navigation-runtime-ktx-2.8.9\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7c39921aed749974dd7e77d52362f1ed\transformed\navigation-compose-2.8.9\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-work:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a60ddc7b721f69f28105b49ea5e5cebb\transformed\hilt-work-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:hilt-android:2.61] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\264170df4fc6fe3bb804d66bba35c9a6\transformed\hilt-android-2.61\AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a9e5a217c443619a0f2524d50b063aa4\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\1129574440ecdb87d6df5109c324a242\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\628b6a8b4aacae2edf7b2ad58cb4a594\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ccac757bbbbfdd86f0cf9473cf7f620d\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\8f3445759398dec9547f306b2223a1a2\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\53333b3732a1611c0a1559691ab204a0\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ececedae9713d5a1b3f3e8badc540bd4\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4a274a5dde3c6090c7ce134f65bbad8c\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\84f4caa502a6ba88001b808325ca6570\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\bfd1ac25c3027ed3fb0df44b44d580ab\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\eb1b45602bd0824f856f36fd8be4b624\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3bf59cb0a4ae23c2b63a28539e4e91f9\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9ef5ca341df9ba4ab89f6909299158a3\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\412949e756b0b7b08fbb8279e64c5145\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a1e3ff71b5ad78f89b27553981ba651b\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.animation:animation-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9332682619f77af8f106ea82e18026a5\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\c9c836b1e52216595d6cbf192e26edf2\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\465f6b2a1db9af48cc7d3ccbab5ba08c\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.work:work-runtime-ktx:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\6ce38b2cd6f8e5de8deacd14d2407ae3\transformed\work-runtime-ktx-2.10.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.loader:loader:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\fe53a6be1d913ad3f371437dacc992e8\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-ui:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\d2b546ba02bfc6ddedca6124eaa30954\transformed\media3-ui-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-extractor:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\70a54a0a5a077557b83ff116e254f36b\transformed\media3-extractor-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\c61c17893b1f3be56c97470ac1055bc9\transformed\media3-container-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-datasource:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\892154bc02130f091eed20948bb55a24\transformed\media3-datasource-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-decoder:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ab69d871449490d2af03807d71c78df4\transformed\media3-decoder-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-database:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9403d473b42b4a40be6047399aa9c961\transformed\media3-database-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\b620377d11788fe8ca27efdbd6e8a58d\transformed\media3-common-1.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\438f9a3850e106438135d97a8c1a1f4e\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e31ef0632c24bd7c1839e606e4c220bf\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media:media:1.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\75ef01c97cc795e4b32d7289dcc49fd2\transformed\media-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\5e0265b537de724c538dea31acf435f1\transformed\recyclerview-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\045d464f1fa566d2d658d94a34f816e6\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\6391b6693a857afd19a8a134ebfcb0ca\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\903b3273fb2732b61717f690ef798256\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\5a2bf8b2e12ec9bfeedf981b1c373085\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7755a30faae2568217028ace99f85cf1\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a4752c92344f8351c1910c43853a8951\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\64ef09c3243dcd8951558e8cbaa61d0c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34ac8a2f300a1b8b62fce9f1015d0e40\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\cca92b8f70eb1bb9f37e860255fda6f5\transformed\lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9f7aec61440ac0dd2f201208d253e4f4\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\6eb423ba4ae97de6e713388937f50798\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ce62e5522c375187221b5c5de5a2080c\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\952dd325c0acb34f4904d633d26355a4\transformed\lifecycle-service-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\349cbd641dfe3cae163d4dc0559530de\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\217226215fcf0eebce68ddece05a5adb\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\f8b16419a00934ec6600a5226a00c332\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e1eb1b356eba3a2a5c7d284df1ee460f\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\41c865be680292d5299a71832e8a3479\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\47ab3cac6cf859b69a55910aa8c94925\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\c5ab54c323d9300c4539ff6cf37b445f\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\f183c9e5e8da9a8fd3c8f01be7c09057\transformed\material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\fc8298a4baa60a0d4e5d61eeb67839e3\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\09d250616cca6e48538a30fd20ca21c0\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\eed4ad4ffc7ce3a6bd1d654fc45f45cc\transformed\activity-ktx-1.10.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e419ab5a6bee0bc4b363896122a536c7\transformed\activity-1.10.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\d42e5eb08cc878f04dc702455d5f6dd8\transformed\activity-compose-1.10.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\15d0e3bc34e68f00581249bb8fe8529e\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3bb1a590bac6dbb77b142a5e74ceb59f\transformed\core-ktx-1.15.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\10500c68fe353434792ab363a0d5e574\transformed\room-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\474658517d92550fd418c8153a3d8e75\transformed\datastore-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\2b5f9a399c7b51effbd2e798f1421cf2\transformed\datastore-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4e102f37a84ac25d2e941cb76251c6b9\transformed\datastore-preferences-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\67e9353f8da591a6efdf9fcc61f98a50\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7f294febdb21b382398364d24c28e442\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\df2740b4b764484b5d11a642db1cd3e8\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4ca9e55627b561f28ebe594a7ab44ec1\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\8ff093e0055c62a762a9a8e46deee845\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\97a2d802a8688d69799663e26e34e20e\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a211e71c540e5af3293b33c800d25ea6\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\b21c3cc18f52b87efb2dc3e5dfdd4181\transformed\sqlite-framework-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\008f77db6e7ce5f33da0d229aa854bfa\transformed\sqlite-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ff315c83e3ea30d1bae307a8374eb44d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9b1f22f7256bf6e5ec963d76f5b4380e\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e1a00ff6ebfe816c6c6a935abdfe9072\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4b2481f63e47a9c955b807a35faeb1bf\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58df12b6fa8fe886adde66e745b2798d\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.61] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\de93c29e32e35f358058ead5b57ebd34\transformed\dagger-lint-aar-2.61\AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:6:5-77
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:6:22-74
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:8:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:10:5-81
+MERGED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:25:5-81
+MERGED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:10:22-78
+uses-permission#android.permission.VIBRATE
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:12:5-66
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:12:22-63
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:15:5-17:31
+	tools:node
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:17:9-28
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:16:9-63
+application
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:19:5-75:19
+INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:19:5-75:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\412949e756b0b7b08fbb8279e64c5145\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\412949e756b0b7b08fbb8279e64c5145\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a1e3ff71b5ad78f89b27553981ba651b\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a1e3ff71b5ad78f89b27553981ba651b\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\8ff093e0055c62a762a9a8e46deee845\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\8ff093e0055c62a762a9a8e46deee845\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ff315c83e3ea30d1bae307a8374eb44d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ff315c83e3ea30d1bae307a8374eb44d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml
+	android:localeConfig
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:26:9-51
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:28:9-35
+	android:label
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:25:9-41
+	android:fullBackupContent
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:23:9-54
+	android:roundIcon
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:27:9-54
+	android:icon
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:24:9-43
+	android:allowBackup
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:21:9-35
+	android:theme
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:29:9-55
+	android:dataExtractionRules
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:22:9-65
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:20:9-38
+activity#com.skysoftsolutions.localaiapp.MainActivity
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:31:9-40:20
+	android:windowSoftInputMode
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:35:13-55
+	android:exported
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:33:13-36
+	android:theme
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:34:13-59
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:32:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:36:13-39:29
+action#android.intent.action.MAIN
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:37:17-69
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:37:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:38:17-77
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:38:27-74
+receiver#com.skysoftsolutions.localaiapp.core.notification.ReminderBroadcastReceiver
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:42:9-52:20
+	android:enabled
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:44:13-35
+	android:exported
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:45:13-37
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:43:13-72
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.MY_PACKAGE_REPLACED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:46:13-51:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:47:17-79
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:47:25-76
+action#android.intent.action.TIME_SET
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:48:17-73
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:48:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:49:17-81
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:49:25-78
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:50:17-84
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:50:25-81
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:59:13-61:54
+	android:resource
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:61:17-51
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:60:17-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:69:13-72:39
+REJECTED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:34:13-36:52
+	tools:node
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:72:17-36
+	android:value
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:71:17-49
+	android:name
+		ADDED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml:70:17-68
+uses-sdk
+INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml
+INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml
+MERGED from [androidx.core:core-splashscreen:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\75583b8ade3f7f01e323f381688b80ea\transformed\core-splashscreen-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-splashscreen:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\75583b8ade3f7f01e323f381688b80ea\transformed\core-splashscreen-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\f79a8a0eb3bc2ab6ff617fc6c5f826f2\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\f79a8a0eb3bc2ab6ff617fc6c5f826f2\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ec16d8651f75a8178bfbbb37473ddf1a\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ec16d8651f75a8178bfbbb37473ddf1a\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3ad0e9aa9bdf8e143acdafa911f03373\transformed\hilt-navigation-compose-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3ad0e9aa9bdf8e143acdafa911f03373\transformed\hilt-navigation-compose-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7a4b3035a75d17f560e3a38520458cdc\transformed\hilt-navigation-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7a4b3035a75d17f560e3a38520458cdc\transformed\hilt-navigation-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\5033c4e9ab7e9a8ea0b7b7a34c4b829a\transformed\navigation-common-2.8.9\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\5033c4e9ab7e9a8ea0b7b7a34c4b829a\transformed\navigation-common-2.8.9\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3124bc6d1437e7d744eec730d593634e\transformed\navigation-runtime-2.8.9\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3124bc6d1437e7d744eec730d593634e\transformed\navigation-runtime-2.8.9\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\b5bede289560ce54557b03f196741258\transformed\navigation-common-ktx-2.8.9\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\b5bede289560ce54557b03f196741258\transformed\navigation-common-ktx-2.8.9\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\402cf282d9ebd5db1b0cb53eee262daa\transformed\navigation-runtime-ktx-2.8.9\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\402cf282d9ebd5db1b0cb53eee262daa\transformed\navigation-runtime-ktx-2.8.9\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7c39921aed749974dd7e77d52362f1ed\transformed\navigation-compose-2.8.9\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.9] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7c39921aed749974dd7e77d52362f1ed\transformed\navigation-compose-2.8.9\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-work:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a60ddc7b721f69f28105b49ea5e5cebb\transformed\hilt-work-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.hilt:hilt-work:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a60ddc7b721f69f28105b49ea5e5cebb\transformed\hilt-work-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:hilt-android:2.61] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\264170df4fc6fe3bb804d66bba35c9a6\transformed\hilt-android-2.61\AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.61] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\264170df4fc6fe3bb804d66bba35c9a6\transformed\hilt-android-2.61\AndroidManifest.xml:18:3-42
+MERGED from [androidx.fragment:fragment:1.5.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a9e5a217c443619a0f2524d50b063aa4\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a9e5a217c443619a0f2524d50b063aa4\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\1129574440ecdb87d6df5109c324a242\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\1129574440ecdb87d6df5109c324a242\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\628b6a8b4aacae2edf7b2ad58cb4a594\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\628b6a8b4aacae2edf7b2ad58cb4a594\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ccac757bbbbfdd86f0cf9473cf7f620d\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ccac757bbbbfdd86f0cf9473cf7f620d\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\8f3445759398dec9547f306b2223a1a2\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\8f3445759398dec9547f306b2223a1a2\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\53333b3732a1611c0a1559691ab204a0\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\53333b3732a1611c0a1559691ab204a0\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ececedae9713d5a1b3f3e8badc540bd4\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ececedae9713d5a1b3f3e8badc540bd4\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4a274a5dde3c6090c7ce134f65bbad8c\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4a274a5dde3c6090c7ce134f65bbad8c\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\84f4caa502a6ba88001b808325ca6570\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\84f4caa502a6ba88001b808325ca6570\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\bfd1ac25c3027ed3fb0df44b44d580ab\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\bfd1ac25c3027ed3fb0df44b44d580ab\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\eb1b45602bd0824f856f36fd8be4b624\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\eb1b45602bd0824f856f36fd8be4b624\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3bf59cb0a4ae23c2b63a28539e4e91f9\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3bf59cb0a4ae23c2b63a28539e4e91f9\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9ef5ca341df9ba4ab89f6909299158a3\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9ef5ca341df9ba4ab89f6909299158a3\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\412949e756b0b7b08fbb8279e64c5145\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\412949e756b0b7b08fbb8279e64c5145\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a1e3ff71b5ad78f89b27553981ba651b\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a1e3ff71b5ad78f89b27553981ba651b\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9332682619f77af8f106ea82e18026a5\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9332682619f77af8f106ea82e18026a5\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\c9c836b1e52216595d6cbf192e26edf2\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\c9c836b1e52216595d6cbf192e26edf2\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\465f6b2a1db9af48cc7d3ccbab5ba08c\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\465f6b2a1db9af48cc7d3ccbab5ba08c\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\6ce38b2cd6f8e5de8deacd14d2407ae3\transformed\work-runtime-ktx-2.10.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\6ce38b2cd6f8e5de8deacd14d2407ae3\transformed\work-runtime-ktx-2.10.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\fe53a6be1d913ad3f371437dacc992e8\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\fe53a6be1d913ad3f371437dacc992e8\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-ui:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\d2b546ba02bfc6ddedca6124eaa30954\transformed\media3-ui-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-ui:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\d2b546ba02bfc6ddedca6124eaa30954\transformed\media3-ui-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\70a54a0a5a077557b83ff116e254f36b\transformed\media3-extractor-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\70a54a0a5a077557b83ff116e254f36b\transformed\media3-extractor-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\c61c17893b1f3be56c97470ac1055bc9\transformed\media3-container-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\c61c17893b1f3be56c97470ac1055bc9\transformed\media3-container-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\892154bc02130f091eed20948bb55a24\transformed\media3-datasource-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\892154bc02130f091eed20948bb55a24\transformed\media3-datasource-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ab69d871449490d2af03807d71c78df4\transformed\media3-decoder-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ab69d871449490d2af03807d71c78df4\transformed\media3-decoder-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9403d473b42b4a40be6047399aa9c961\transformed\media3-database-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9403d473b42b4a40be6047399aa9c961\transformed\media3-database-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\b620377d11788fe8ca27efdbd6e8a58d\transformed\media3-common-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\b620377d11788fe8ca27efdbd6e8a58d\transformed\media3-common-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\438f9a3850e106438135d97a8c1a1f4e\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\438f9a3850e106438135d97a8c1a1f4e\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e31ef0632c24bd7c1839e606e4c220bf\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e31ef0632c24bd7c1839e606e4c220bf\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\75ef01c97cc795e4b32d7289dcc49fd2\transformed\media-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.media:media:1.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\75ef01c97cc795e4b32d7289dcc49fd2\transformed\media-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\5e0265b537de724c538dea31acf435f1\transformed\recyclerview-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\5e0265b537de724c538dea31acf435f1\transformed\recyclerview-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\045d464f1fa566d2d658d94a34f816e6\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\045d464f1fa566d2d658d94a34f816e6\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\6391b6693a857afd19a8a134ebfcb0ca\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\6391b6693a857afd19a8a134ebfcb0ca\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\903b3273fb2732b61717f690ef798256\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\903b3273fb2732b61717f690ef798256\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\5a2bf8b2e12ec9bfeedf981b1c373085\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\5a2bf8b2e12ec9bfeedf981b1c373085\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7755a30faae2568217028ace99f85cf1\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7755a30faae2568217028ace99f85cf1\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a4752c92344f8351c1910c43853a8951\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a4752c92344f8351c1910c43853a8951\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\64ef09c3243dcd8951558e8cbaa61d0c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\64ef09c3243dcd8951558e8cbaa61d0c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34ac8a2f300a1b8b62fce9f1015d0e40\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34ac8a2f300a1b8b62fce9f1015d0e40\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\cca92b8f70eb1bb9f37e860255fda6f5\transformed\lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\cca92b8f70eb1bb9f37e860255fda6f5\transformed\lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9f7aec61440ac0dd2f201208d253e4f4\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9f7aec61440ac0dd2f201208d253e4f4\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\6eb423ba4ae97de6e713388937f50798\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\6eb423ba4ae97de6e713388937f50798\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ce62e5522c375187221b5c5de5a2080c\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ce62e5522c375187221b5c5de5a2080c\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\952dd325c0acb34f4904d633d26355a4\transformed\lifecycle-service-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\952dd325c0acb34f4904d633d26355a4\transformed\lifecycle-service-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\349cbd641dfe3cae163d4dc0559530de\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\349cbd641dfe3cae163d4dc0559530de\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\217226215fcf0eebce68ddece05a5adb\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\217226215fcf0eebce68ddece05a5adb\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\f8b16419a00934ec6600a5226a00c332\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\f8b16419a00934ec6600a5226a00c332\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e1eb1b356eba3a2a5c7d284df1ee460f\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e1eb1b356eba3a2a5c7d284df1ee460f\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\41c865be680292d5299a71832e8a3479\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\41c865be680292d5299a71832e8a3479\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\47ab3cac6cf859b69a55910aa8c94925\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\47ab3cac6cf859b69a55910aa8c94925\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\c5ab54c323d9300c4539ff6cf37b445f\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\c5ab54c323d9300c4539ff6cf37b445f\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\f183c9e5e8da9a8fd3c8f01be7c09057\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\f183c9e5e8da9a8fd3c8f01be7c09057\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\fc8298a4baa60a0d4e5d61eeb67839e3\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\fc8298a4baa60a0d4e5d61eeb67839e3\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\09d250616cca6e48538a30fd20ca21c0\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\09d250616cca6e48538a30fd20ca21c0\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\eed4ad4ffc7ce3a6bd1d654fc45f45cc\transformed\activity-ktx-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\eed4ad4ffc7ce3a6bd1d654fc45f45cc\transformed\activity-ktx-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e419ab5a6bee0bc4b363896122a536c7\transformed\activity-1.10.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e419ab5a6bee0bc4b363896122a536c7\transformed\activity-1.10.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\d42e5eb08cc878f04dc702455d5f6dd8\transformed\activity-compose-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\d42e5eb08cc878f04dc702455d5f6dd8\transformed\activity-compose-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\15d0e3bc34e68f00581249bb8fe8529e\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\15d0e3bc34e68f00581249bb8fe8529e\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3bb1a590bac6dbb77b142a5e74ceb59f\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\3bb1a590bac6dbb77b142a5e74ceb59f\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\10500c68fe353434792ab363a0d5e574\transformed\room-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\10500c68fe353434792ab363a0d5e574\transformed\room-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\474658517d92550fd418c8153a3d8e75\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\474658517d92550fd418c8153a3d8e75\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\2b5f9a399c7b51effbd2e798f1421cf2\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\2b5f9a399c7b51effbd2e798f1421cf2\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4e102f37a84ac25d2e941cb76251c6b9\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.4] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4e102f37a84ac25d2e941cb76251c6b9\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\67e9353f8da591a6efdf9fcc61f98a50\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\67e9353f8da591a6efdf9fcc61f98a50\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7f294febdb21b382398364d24c28e442\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\7f294febdb21b382398364d24c28e442\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\df2740b4b764484b5d11a642db1cd3e8\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\df2740b4b764484b5d11a642db1cd3e8\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4ca9e55627b561f28ebe594a7ab44ec1\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4ca9e55627b561f28ebe594a7ab44ec1\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\8ff093e0055c62a762a9a8e46deee845\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\8ff093e0055c62a762a9a8e46deee845\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\97a2d802a8688d69799663e26e34e20e\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\97a2d802a8688d69799663e26e34e20e\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a211e71c540e5af3293b33c800d25ea6\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a211e71c540e5af3293b33c800d25ea6\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\b21c3cc18f52b87efb2dc3e5dfdd4181\transformed\sqlite-framework-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\b21c3cc18f52b87efb2dc3e5dfdd4181\transformed\sqlite-framework-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\008f77db6e7ce5f33da0d229aa854bfa\transformed\sqlite-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\008f77db6e7ce5f33da0d229aa854bfa\transformed\sqlite-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ff315c83e3ea30d1bae307a8374eb44d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\ff315c83e3ea30d1bae307a8374eb44d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9b1f22f7256bf6e5ec963d76f5b4380e\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\9b1f22f7256bf6e5ec963d76f5b4380e\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e1a00ff6ebfe816c6c6a935abdfe9072\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\e1a00ff6ebfe816c6c6a935abdfe9072\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4b2481f63e47a9c955b807a35faeb1bf\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\4b2481f63e47a9c955b807a35faeb1bf\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58df12b6fa8fe886adde66e745b2798d\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58df12b6fa8fe886adde66e745b2798d\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:dagger-lint-aar:2.61] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\de93c29e32e35f358058ead5b57ebd34\transformed\dagger-lint-aar-2.61\AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.61] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\de93c29e32e35f358058ead5b57ebd34\transformed\dagger-lint-aar-2.61\AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Android Work Space\Projects\LocalAI\app\src\main\AndroidManifest.xml
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\412949e756b0b7b08fbb8279e64c5145\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\412949e756b0b7b08fbb8279e64c5145\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\412949e756b0b7b08fbb8279e64c5145\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:24:13-63
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a1e3ff71b5ad78f89b27553981ba651b\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a1e3ff71b5ad78f89b27553981ba651b\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\a1e3ff71b5ad78f89b27553981ba651b\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\43c999c19e889cab27eba31e9f749e8c\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:23:22-65
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:24:5-79
+MERGED from [androidx.media3:media3-common:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\b620377d11788fe8ca27efdbd6e8a58d\transformed\media3-common-1.5.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-common:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\b620377d11788fe8ca27efdbd6e8a58d\transformed\media3-common-1.5.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\438f9a3850e106438135d97a8c1a1f4e\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\438f9a3850e106438135d97a8c1a1f4e\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:24:22-76
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:26:22-74
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:116:13-120:29
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.1] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\efea0d30fd873e04e5665a0a904952f4\transformed\work-runtime-2.10.1\AndroidManifest.xml:140:25-85
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+permission#com.skysoftsolutions.localaiapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-permission#com.skysoftsolutions.localaiapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\50e938ac9dd81ae4fa079c5748f57276\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\34a07372689f95f259272083b3ad797a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.7.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\58c0216c95cf67cbaabfdea02d1cd420\transformed\room-runtime-release\AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\AndroidWorkSpace\dependency\caches\9.4.1\transforms\017e575debadb2dc2df9b062dd0c7c97\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
