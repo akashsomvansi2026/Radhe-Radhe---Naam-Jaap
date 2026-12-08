@@ -7,6 +7,7 @@ import android.os.Build
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.os.VibratorManager
+import com.skysoftsolutions.localaiapp.R
 import dagger.hilt.android.qualifiers.ApplicationContext
 import java.io.File
 import java.io.FileOutputStream
@@ -34,7 +35,7 @@ class ChantFeedbackHelper @Inject constructor(
 
     private val soundPool: SoundPool by lazy {
         SoundPool.Builder()
-            .setMaxStreams(4)
+            .setMaxStreams(3)
             .setAudioAttributes(
                 AudioAttributes.Builder()
                     .setUsage(AudioAttributes.USAGE_MEDIA)
@@ -56,6 +57,9 @@ class ChantFeedbackHelper @Inject constructor(
     @Volatile
     private var bellLoaded: Boolean = false
 
+    @Volatile
+    private var lastTapStreamId: Int = 0
+
     init {
         preloadSounds()
     }
@@ -63,14 +67,10 @@ class ChantFeedbackHelper @Inject constructor(
     private fun preloadSounds() {
         runCatching {
             val soundDir = File(context.cacheDir, "chant_sounds").apply { mkdirs() }
-            val beadFile = File(soundDir, "tulsi_bead_v2.wav")
             val bellFile = File(soundDir, "temple_bell_v2.wav")
 
-            if (!beadFile.exists()) {
-                writeWavFile(beadFile, generateTulsiBeadPcm(), SAMPLE_RATE)
-            }
             if (!bellFile.exists()) {
-                writeWavFile(bellFile, generateTempleBellPcm(), SAMPLE_RATE)
+                writeWavFile(bellFile, generateTempleBellPcm())
             }
 
             soundPool.setOnLoadCompleteListener { _, sampleId, status ->
@@ -79,17 +79,20 @@ class ChantFeedbackHelper @Inject constructor(
                     if (sampleId == bellSoundId) bellLoaded = true
                 }
             }
-            tapSoundId = soundPool.load(beadFile.absolutePath, 1)
+            tapSoundId = soundPool.load(context, R.raw.radha_naam_single, 1)
             bellSoundId = soundPool.load(bellFile.absolutePath, 1)
         }
     }
 
     fun onChantTap(vibrateEnabled: Boolean, soundEnabled: Boolean) {
         if (vibrateEnabled) {
-            performVibration(durationMs = 18L, amplitude = 85)
+            performVibration()
         }
         if (soundEnabled && tapLoaded && tapSoundId != 0) {
-            soundPool.play(tapSoundId, 0.75f, 0.75f, 1, 0, 1.0f)
+            if (lastTapStreamId != 0) {
+                soundPool.stop(lastTapStreamId)
+            }
+            lastTapStreamId = soundPool.play(tapSoundId, 1.0f, 1.0f, 1, 0, 1.0f)
         }
     }
 
@@ -102,11 +105,11 @@ class ChantFeedbackHelper @Inject constructor(
         }
     }
 
-    private fun performVibration(durationMs: Long, amplitude: Int) {
+    private fun performVibration() {
         runCatching {
             val v = vibrator ?: return
             if (!v.hasVibrator()) return
-            v.vibrate(VibrationEffect.createOneShot(durationMs, amplitude))
+            v.vibrate(VibrationEffect.createOneShot(18L, 85))
         }
     }
 
@@ -117,33 +120,6 @@ class ChantFeedbackHelper @Inject constructor(
             val timings = longArrayOf(0, 60, 70, 90)
             val amplitudes = intArrayOf(0, 160, 0, 230)
             v.vibrate(VibrationEffect.createWaveform(timings, amplitudes, -1))
-        }
-    }
-
-    /**
-     * Generates a warm, organic wooden/Tulsi mala bead tap with a smooth 3ms attack
-     * and natural decay (no harsh sine beep or click pop).
-     */
-    private fun generateTulsiBeadPcm(): ShortArray {
-        val durationMs = 55
-        val count = (SAMPLE_RATE * durationMs) / 1000
-        val attackSamples = (SAMPLE_RATE * 3) / 1000
-        return ShortArray(count) { i ->
-            val t = i.toDouble() / SAMPLE_RATE
-            val attack = if (i < attackSamples) i.toDouble() / attackSamples else 1.0
-            val decay = exp(-t * 85.0)
-            val tailFade = if (i > count - attackSamples) {
-                (count - i).toDouble() / attackSamples
-            } else {
-                1.0
-            }
-            val wave = sin(2.0 * PI * 320.0 * t) * 0.55 +
-                sin(2.0 * PI * 510.0 * t) * 0.30 +
-                sin(2.0 * PI * 860.0 * t) * 0.15
-            (wave * attack * decay * tailFade * Short.MAX_VALUE * 0.45)
-                .toInt()
-                .coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt())
-                .toShort()
         }
     }
 
@@ -173,20 +149,20 @@ class ChantFeedbackHelper @Inject constructor(
         }
     }
 
-    private fun writeWavFile(file: File, pcm: ShortArray, sampleRate: Int) {
+    private fun writeWavFile(file: File, pcm: ShortArray) {
         val dataSize = pcm.size * 2
         val header = ByteBuffer.allocate(44).order(ByteOrder.LITTLE_ENDIAN).apply {
             put("RIFF".toByteArray(Charsets.US_ASCII))
             putInt(36 + dataSize)
             put("WAVE".toByteArray(Charsets.US_ASCII))
             put("fmt ".toByteArray(Charsets.US_ASCII))
-            putInt(16) // PCM subchunk size
-            putShort(1) // AudioFormat = PCM
-            putShort(1) // Channels = Mono
-            putInt(sampleRate)
-            putInt(sampleRate * 2) // ByteRate
-            putShort(2) // BlockAlign
-            putShort(16) // BitsPerSample
+            putInt(16)
+            putShort(1)
+            putShort(1)
+            putInt(SAMPLE_RATE)
+            putInt(SAMPLE_RATE * 2)
+            putShort(2)
+            putShort(16)
             put("data".toByteArray(Charsets.US_ASCII))
             putInt(dataSize)
         }.array()
